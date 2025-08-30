@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media queries</title>
+    <link rel="stylesheet" href="css/style.css"> <!--Liga para conectar con CSS-->
+
+    <!--Inserción de fuente en HTML-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+    </style>
+
+</head>
+
+<body>
+    <main>
+        <nav>
+            <a href="">Home</a>
+            <a href="">Archive</a>
+            <a href="">Contact</a>
+        </nav>
+        <header>
+            <h1>Media Queries</h1>
+        </header>
+        <section id="seccionPrimera">
+            <p>Las <i>Medias Queries</i> son un módulo de CSS3 que adapta la representación del cotenido a las
+                caracteristicas de un dispositivo.</p>
+            <p>Se convirtió en un estándar recomendado por la W3C en junio de 2012 y es un principio básico del
+                <b>Diseño Web Adaptativo</b>.
+            </p>
+            <h2>Diferentes resoluciones de pantallas según el dispositivo.</h2>
+            <h3>Computadora de escritorio:</h3>
+            <p>Desde 1920x1080.</p>
+            <h3>Laptop y tablet Horizontal:</h3>
+            <p>Max-width de hasta 1024px.</p>
+            <h3>Tablet vertical y smartphone horizontal:</h3>
+            <p>Max-width de hasta 720px.</p>
+            <h3>Smartphone vertical:</h3>
+            <p>Max-width de hasta 480px.</p>
+
+            <p>Los media querie son propias de CSS. Nos permiten generar diferentes estilos, acomodos, etc del contenido
+                de la pagina segun su resolucion de pantalla o el ancho del veiwport del navegador.</p>
+
+            <h3>Los medias queries se utilizan para lo siguiente:</h3>
+            <img src="">
+            <ul>
+                <li>
+                    <p>Para aplicar estilo condicionalmente utilizando reglas en css: media o import.</p>
+                </li>
+                <li>Poder segmentar los medios especificos para style, link, source y otros HTML con el atributo media.
+                </li>
+            </ul>
+            <img src=" recursos/img/What-iS-CSS-media-Query-2429367144.png" alt="" width="600px">
+        </section>
+
+        <section id="seccionSegunda">
+            <h1>Historia</h1>
+            <p>Las <i>medias queries</i> se esbozaron por primera vez en la propuesta inicial de CSS de <b>Hakon Wium
+                    Lie</b> en 1994, pero no se convirtió en parte de CSS1.</p>
+            <p>La recomendación HTML4 de 1997 muestra un ejemplo de como podría agregarse en el futuro.</p>
+            <p>En el 2000, la W3C comenzó a trabajar en las medias queries y también en otro esquema para el soporte de
+                varios dispositivos: CC/PP <i>(Composite Capability/Preference Profiles).</i></p>
+            <p>Las 2 acciones estaban orientadas al mismo problema, pero CC/PP es centrado en el servidor, mientras los
+                Medias Queries están centrados en el cliente.</p>
+            <p>El primer borrador público para Media Queries fue publicado en 2001, y la especificación se convirtió en
+                una recomendación de la W3C en el 2012 después que los navegadores le dieran soporte.</p>
+            <img id="imagen" src="recursos/img/W3C recommendation.png" alt="W3C recommendation" width="600px">
+        </section>
+
+        <section id="seccionTercera">
+            <h1>@Media CSS3</h1>
+            <p>CSS3 introdujo media queries que extedieron la idea de los tipos de media CSS2; en lugar de buscar un
+                tipo de dispositivo, analizan la capacidad del dispositivo.</p>
+            <p>Las medias queries se pueden utilizar para verificar muchas cosas, como:</p>
+            <ul>
+                <li><b>ancho y alto de la ventana gráfica.</b></li>
+                <li><b>ancho y alto del dispositivo.</b></li>
+                <li><b>orientacion del dispositivo (horizontal y vertical).</b></li>
+                <li><b>resolucion.</b></li>
+            </ul>
+            <p>El uso de media queries es una técnica popular para entregar una hoja de estilo personalizada para
+                computadoras de escritorio, computadoras portátiles, tabletas y teléfonos móviles (como los teléfonos
+                iPhone y Android).</p>
+        </section>
+
+        <footer>
+            <p>Diseño Web Adaptativo HTML5 y CSS3.</p>
+            <p>Semestre 2025 - B, Universidad Autónoma de la Ciudad Juárez.</p>
+        </footer>
+
+    </main>
+</body>
+
+</html>
